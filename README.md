@@ -1,4 +1,4 @@
-# First-machine-learning-project-Predicting-hours-of-earn-per-week
+# Predicting-hours-of-earn-per-week
 ## Overview:
 this is a project that includes data cleaning,data visualization(with interpretations),data pre-processing and machine learning using two models:randomforest and linearregression.
 ## Objective:
